@@ -1,0 +1,172 @@
+body {
+  font-family: 'Orbitron', sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  height: 100vh;
+  display: flex;
+  place-items: center;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  margin: 0;
+}
+
+
+@keyframes neonFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+
+#main {
+  position: fixed;
+  width: 250px;
+  height: 100px;
+  margin-left: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 20px 40px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+}
+
+#display {
+  /* font-size: 2rem; */
+  letter-spacing: 2px;
+  color: #00ffcc;
+  /* text-shadow: 0 0 10px #2c3332, 0 0 20px #00ffcc; */
+  transition: all 0.3s ease;
+}
+
+span {
+  font-size: 1.7rem;
+  /* This will make the text size larger */
+  font-weight: bold;
+  color: #00ffcc;
+  /* Neon color */
+  font-family: monospace;
+}
+
+#heading {
+  /* margin-top: 5px;  text-decoration: underline; */
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #b4cac5;
+}
+
+#start {
+  margin-top: 250px;
+  margin-right: 130px;
+  position: absolute;
+  padding: 10px 20px;
+  border:1.vh solid #000;
+  border-radius: 8px;
+  background: #334d4d00;
+  color: #000;
+  font-size: 1.4rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#stop {
+  margin-top: 250px;
+  margin-right: -130px;
+  position: absolute;
+  padding: 10px 20px;
+  border: 1.vh solid #000;
+  border-radius: 8px;
+  background: #334d4d00;
+  color: #000;
+  font-size: 1.4rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #00e6b8;
+  transform: scale(1.1);
+  box-shadow: 0 0 10px #00ffcc;
+}
+
+
+#popup-message {
+  position: fixed;
+  /* Fixes its position relative to the viewport */
+  bottom: 20px;
+  /* 20px from the bottom */
+  right: 20px;
+  /* 20px from the right */
+  padding: 15px 25px;
+  background-color: #333;
+  color: white;
+  border-radius: 5px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: opacity 0.5s ease-in-out, visibility 0.5s ease-in-out;
+  z-index: 1000;
+}
+
+.hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.themes {
+  margin-top: 150px;
+  /* border: 2px solid black; */
+  display: inline-flex;
+  width: 300px;
+  height: 50px;
+  transition: 0.3s;
+  gap: 10px;
+  border-radius: 10px;
+  justify-content: center;
+  padding-top: 13px;
+  font-size: 1.2rem;
+}
+
+.themes button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 10px #effefb;
+  border-radius: 15px;
+  color: inherit;
+}
+
+/* Dark Neon Gradient */
+#dark {
+  background: linear-gradient(270deg, #0a0a1a 0%, #0d1a2d 20%, #1a2d3d 40%, #0a1a2d 60%, #0d1a2d 80%, #0a0a1a 100%);
+  background-size: 300% 300%;
+  animation: neonFlow 40s ease infinite;
+  color: #87a59fff;
+}
+
+/* Light Neon Gradient */
+#cool {
+  background: linear-gradient(270deg, #4f5152 0%, #8fd9f1 20%, #73c8ed 40%, #a8dff1 60%, #62b3d6 80%, #41b1e1 100%);
+  background-size: 300% 300%;
+  animation: neonFlow 40s ease infinite;
+  color: #1d4437ff;
+
+}
+
+#light {
+  background: linear-gradient(270deg, #e9e9ed 10%, #b3b4b7 20%, #f2f5f6 40%, #fefffffb 60%, #c7d1d4cb 80%, #a4faed 100%);
+  background-size: 300% 300%;
+  animation: neonFlow 10s ease infinite;
+  color: #494545ff;
+}
